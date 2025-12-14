@@ -3,8 +3,6 @@ export interface MuscularGroup {
 
   title: string;
 
-  weekDays?: string;
-
   createdAt: Date;
 
   updatedAt: Date;

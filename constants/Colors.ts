@@ -4,7 +4,7 @@ export default {
   mainBlue: '#1e35caff',
   mainGreen: '#1DA446',
   mainGray: '#dfdfdfff',
-  darkerGray: '#989898ff',
+  darkerGray: '#676767ff',
   mainYellow: '#FFE44B',
   errorRed: '#ff0000ff'
 }
