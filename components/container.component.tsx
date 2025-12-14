@@ -1,4 +1,4 @@
-import React, { ReactElement } from "react";
+import React from "react";
 import { StyleSheet, View } from "react-native";
 
 export default function Container({ children }: React.PropsWithChildren) {
@@ -16,6 +16,6 @@ const containerStyle = StyleSheet.create({
     padding: 30,
     flex: 1,
     justifyContent: 'center',
-    marginBottom: 100,
+    position: 'relative',
   },
 })
